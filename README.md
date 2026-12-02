@@ -1,6 +1,6 @@
 # internet_quota_planner
 
-A new Flutter project.
+this an app made to calculate your internet quota and download time when downloading a file
 
 ## Getting Started
 
